@@ -1,0 +1,101 @@
+/* ======================================= */
+/* === STYLES UNTUK HALAMAN LOGIN/REGISTER === */
+/* ======================================= */
+
+/* Menggunakan layout fleksibel untuk memposisikan form di tengah halaman */
+body.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(
+    --light-bg
+  ); /* Menggunakan latar belakang terang yang sama */
+  padding: 20px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px; /* Ukuran form yang ringkas */
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Shadow yang lebih menonjol */
+  text-align: center;
+}
+
+.form-container h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Glow biru */
+  outline: none;
+}
+
+/* Menyesuaikan tombol submit agar konsisten dengan cta-button */
+.form-group input[type="submit"] {
+  width: 100%;
+  /* Mengambil gaya dari cta-button primary */
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 1rem;
+}
+
+.form-group input[type="submit"]:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.form-container p {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--secondary-color);
+}
+
+.form-container p a {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Gaya untuk pesan error (jika Anda menampilkan error di form) */
+.form-error {
+  color: #dc3545; /* Merah untuk error */
+  margin-top: -10px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  text-align: left;
+}

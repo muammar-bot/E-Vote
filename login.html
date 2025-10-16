@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/login&regis.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Login Akun</h2>
+      <form action="../Php/login.php" method="post">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" name="username" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" name="password" required />
+        </div>
+        <div class="form-group">
+          <input type="submit" class="cta-button" value="Login" />
+        </div>
+        <p>Belum punya akun? <a href="register.html">Daftar sekarang</a>.</p>
+      </form>
+    </div>
+  </body>
+</html>
